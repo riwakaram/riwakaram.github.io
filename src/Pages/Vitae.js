@@ -18,6 +18,7 @@ import IEEEXtremeCertificate from "../Files/IEEE_Xtreme_2022_Certificate_of_Part
 import LebanonAIChallengeCertificate from "../Files/Lebanon_AI_&_IoT_Challenge_First_Place_Winner.pdf";
 import MATLABOnrampCertificate from "../Files/MATLAB_Onramp_Course_Completion_Certificate.pdf";
 import MentorCollectiveCertificate from "../Files/Mentor_Collective_Mentorship.pdf";
+import MEPCertificate from "../Files/MEP FA26 Certificate.pdf";
 import MSThesis from "../Files/MS_Thesis.pdf";
 import Resume from "../Files/Riwa_Karam_Resume.pdf";
 import AdditionalCertificate from "../Files/Riwa_Karam_2026_03_26.pdf";
@@ -45,14 +46,14 @@ const ResourceLinks = ({ links }) => (
 const Vitae = () => {
     const highlights = [
         {
-            label: "Current Role",
-            value: "Graduate Student Researcher",
-            detail: "Electrical and Computer Engineering, UC Irvine",
+            label: "Research Role",
+            value: "PhD Candidate",
+            detail: "Robot Ecology Lab · Electrical and Computer Engineering, UC Irvine",
         },
         {
-            label: "Research Home",
-            value: "Robot Ecology Lab",
-            detail: "Multi-agent systems, machine learning, and robotics",
+            label: "Engineering Foundation",
+            value: "Computer Engineering",
+            detail: "Computer architecture, microcontrollers, and embedded systems",
         },
         {
             label: "Industry Experience",
@@ -72,6 +73,7 @@ const Vitae = () => {
                         subtitle="University of California, Irvine | 09/2023 - Expected 06/2027"
                         description="Research in collaborative multi-agent systems, optimization, machine learning, ecology-inspired robotics, coverage control, formation control, and human-swarm interaction."
                         list={[
+                            "Dissertation: Collaboration in Multi-Agent Systems: From Assignment to Learning",
                             "Lab: UCI Robot Ecology Lab",
                             "Advisors: Professor Magnus Egerstedt and Professor Yanning Shen",
                             "Clubs: Table Tennis, GEECS",
@@ -84,17 +86,17 @@ const Vitae = () => {
                         seminars, and thesis requirements. Research in formation control, 
                         human-swarm interaction, and applied computer vision."
                         list={[
-                            "GPA: 3.975/4.0",
+                            "GPA: 3.97/4.00",
                             "Master Thesis Title: A Graphical Interface for Specifying and Establishing Multi-Robot Formations",
                             "Relevant Coursework: Optimization, Network Science, Control and Machine Learning, Quantum Computing.",
                         ]}
                     />
                     <CardItem
                         title="Bachelor of Science, Computer Engineering"
-                        subtitle="University of Balamand, Al-Kurah | 09/2020 - 05/2023"
+                        subtitle="University of Balamand, Al-Kurah | 08/2020 - 06/2023"
                         description="Completed a Bachelor's degree in Computer Engineering and graduated as valedictorian of class 2023. Worked on projects involving embedded systems, computer architecture, and complex engineering design."
                         list={[
-                            "GPA: 3.9/4.0",
+                            "GPA: 3.90/4.00",
                             "Computer Engineering Class of 2023 Valedictorian",
                             "Activities: Varsity Volleyball Team, IEEE UoB Student Member",
                             "Graduation Project Title: Gamification of Virtual Reality Kitchen Scenarios",
@@ -128,11 +130,9 @@ const Vitae = () => {
                         subtitle="Mechatronics Research Engineer Intern"
                         description="June 2025 - September 2025 | Wilton, CT"
                         list={[
-                            "Investigated machine health monitoring using statistical modeling and Bayesian hierarchical methods for uncertainty quantification and structural modeling.",
-                            "Developed a Bayesian hierarchical model using Python and the pymc library to predict drift effects and performance degradation, enabling root-cause analysis across machine lifetimes.",
-                            "Developed decision tree, random forest, multiple regression, and other toy regression models on subsets of the data to compare results with the Bayesian model and better understand the data.",
-                            "Conducted data collection, data analysis, and data preprocessing using Python and MATLAB, including regression modeling, principal component analysis (PCA), and heatmap-based pattern recognition.",
-                            "Learned and applied Monte Carlo Markov Chains (MCMC), Bayesian statistics, statistical methods, and time-lag regression techniques.",
+                            "Developed Bayesian hierarchical models in Python and PyMC to characterize performance drift and quantify uncertainty across machine lifetimes, supporting root-cause analysis.",
+                            "Benchmarked decision trees, random forests, and regression models to investigate patterns associated with machine performance degradation.",
+                            "Analyzed experimental data using principal component analysis, Markov chain Monte Carlo, and time-lag regression to characterize machine behavior and temporal dependencies.",
                         ]}
                     />
                     <CardItem
@@ -140,10 +140,9 @@ const Vitae = () => {
                         subtitle="Mechatronics and Control Systems Engineer Intern"
                         description="June 2024 - September 2024 | Wilton, CT"
                         list={[
-                            "Developed a Gaussian Process Regression (GPR) model using Python and MATLAB to predict force generated by a piezo-electric actuator with up to +/-2 Newtons of accuracy, which led to an ASML invention.",
-                            "Conducted data analysis and multiple toy regressions and machine learning models to understand correlations and co-dependencies in the data.",
-                            "Automated and merged MATLAB and Python scripts that run testing workflows for mechatronics and software teams, reducing runtime from 40 hours to an overnight run.",
-                            "Investigated feasibility of optimization problems and current-control hardware issues for test stands by analyzing electrical circuitry and alternative hardware.",
+                            "Developed a Gaussian process regression model in Python and MATLAB to predict piezoelectric actuator force within ±2 N; contributed to an ASML invention.",
+                            "Evaluated control hardware and test-stand optimization feasibility through electrical-circuit analysis and assessment of alternative hardware.",
+                            "Automated and integrated MATLAB/Python testing workflows for mechatronics and software teams, reducing a 40-hour process to an overnight run.",
                         ]}
                     />
                     <CardItem
@@ -174,11 +173,12 @@ const Vitae = () => {
                     <CardItem
                         title="UCI Robot Ecology Lab"
                         subtitle="Graduate Student Researcher"
-                        description="October 2023 - Present | Irvine, CA"
+                        description="September 2023 - Present | Irvine, CA"
                         list={[
                             "Conducting research in collaborative multi-agent systems, optimization, machine learning, ecology robotics, coverage control, formation control, and human-swarm interaction under the supervision of Professors Magnus Egerstedt and Yanning Shen.",
-                            "Actively helping maintain the Robot Ecology Lab Robotarium testbed through testing, debugging, robot repair, and troubleshooting.",
-                            "Presented a first-author accepted regular paper at the 64th IEEE Conference on Decision and Control (CDC) in Rio de Janeiro, Brazil.",
+                            "Built and maintained 34 differential-wheeled robots with lab teammates, including debugging, repair, system troubleshooting, and Vicon motion capture integration.",
+                            "Published and presented a first-author regular paper at IEEE CDC 2025 in Rio de Janeiro, Brazil.",
+                            "Presented research at ARM, Inc.’s Robotalk Series in Austin, TX, invited by Dr. Federico Pecora.",
                             "Presented research findings at the 45th SoCal Control Workshop at the University of California, San Diego.",
                             "Won the Software & Algorithms track at the 2026 UCI GEECS Annual Technology Showcase.",
                             "Presented a poster on the master's thesis at the 2025 UCI GEECS Annual Technology Showcase.",
@@ -215,7 +215,7 @@ const Vitae = () => {
                     <CardItem
                         title="Freehand Sketching for End-User Programming of Robot Swarms"
                         organization="arXiv"
-                        subtitle="arXiv preprint, submitted | 2026"
+                        subtitle="arXiv preprint, submitted to IEEE ICRA 2027 | 2026"
                         description="Riwa Karam, Ian Kuo, and Magnus Egerstedt"
                     >
                         <ResourceLinks
@@ -237,7 +237,7 @@ const Vitae = () => {
                     </CardItem>
                     <CardItem
                         title="Learning Altruistic Collaboration in Heterogeneous Multi-Team Systems"
-                        subtitle="arXiv preprint, under review in IEEE Transactions on Robotics (T-RO) | 2026"
+                        subtitle="arXiv preprint, under review in IEEE Transactions on Robotics (second round) | 2026"
                         description="Riwa Karam, Ruoyu Lin, Brooks A. Butler, and Magnus Egerstedt"
                     >
                         <ResourceLinks
@@ -251,7 +251,7 @@ const Vitae = () => {
                                     text: "DOI",
                                 },
                                 {
-                                    href: "https://youtu.be/-2q-zy0wItk",
+                                    href: "https://youtu.be/kgdDk6tI5J8",
                                     text: "Experiments Video",
                                 },
                             ]}
@@ -259,7 +259,7 @@ const Vitae = () => {
                     </CardItem>
                     <CardItem
                         title="Collaboration in Multi-Robot Systems: Taxonomy and Survey of Frameworks for Collaboration"
-                        subtitle="arXiv preprint, under review in IEEE Control Systems Magazine (CSM) | 2026"
+                        subtitle="arXiv preprint, under review in IEEE Control Systems Magazine (second round) | 2026"
                         description="Riwa Karam, Alexander A. Nguyen, Ruoyu Lin, David R. Martin, Diana Morales, Brooks A. Butler, and Magnus Egerstedt"
                     >
                         <ResourceLinks
@@ -323,6 +323,7 @@ const Vitae = () => {
                         title="Journal Reviews"
                         list={[
                             "IEEE Robotics and Automation Letters (RA-L) — 2026",
+                            "IEEE Transactions on Industrial Electronics (TIE) — 2026",
                         ]}
                     />
                     <CardItem
@@ -340,6 +341,11 @@ const Vitae = () => {
             title: "Fellowships and Awards",
             content: (
                 <div className="card-section">
+                    <CardItem
+                        title="Henry Samueli Travel Award Fellowship"
+                        subtitle="University of California, Irvine | November 18, 2026"
+                        description="$2,500 fellowship awarded in recognition of academic excellence, strong research progress, and good academic standing."
+                    />
                     <CardItem
                         title="GEECS Annual Tech Showcase Winner"
                         subtitle="Software & Algorithms Track | University of California, Irvine | Jun 2026"
@@ -538,19 +544,35 @@ const Vitae = () => {
                             "Pandas",
                             "Matplotlib",
                             "Shell Scripting",
-                            "pymc",
+                            "PyMC",
                             "C",
                             "Java",
                             "C#",
                         ]}
                     />
                     <CardItem
-                        title="Hardware Technologies"
+                        title="Computer Engineering and Robot Hardware"
                         list={[
-                            "Robotic Testbeds",
-                            "Motion Capture Systems",
-                            "Robot building",
-                            "Robot debugging",
+                            "Computer Architecture",
+                            "Microcontrollers",
+                            "Embedded Systems",
+                            "Electrical-Circuit Analysis",
+                            "Robotarium",
+                            "Vicon Motion Capture",
+                            "Robot Assembly and Debugging",
+                        ]}
+                    />
+                    <CardItem
+                        title="Robotics, Machine Learning and Optimization"
+                        list={[
+                            "Multi-Agent Collaboration",
+                            "Resource Allocation",
+                            "Decentralized Decision-Making",
+                            "Human-Swarm Interaction",
+                            "Graph Neural Networks",
+                            "Bayesian Inference",
+                            "Gaussian Process Regression",
+                            "Mixed-Integer Linear Programming",
                         ]}
                     />
                     <CardItem
@@ -584,6 +606,21 @@ const Vitae = () => {
             title: "Licenses and Certifications",
             content: (
                 <div className="card-section">
+                    <CardItem
+                        title="Mentoring Excellence Certificate Program (MEP)"
+                        organization="UCI"
+                        subtitle="University of California, Irvine, Graduate Division | November 24, 2026"
+                        description="Completed the Mentoring Excellence Certificate Program, complementing my work mentoring fellow graduate students in UCI’s Electrical Engineering and Computer Science (EECS) department."
+                    >
+                        <ResourceLinks
+                            links={[
+                                {
+                                    href: MEPCertificate,
+                                    text: "Certificate PDF",
+                                },
+                            ]}
+                        />
+                    </CardItem>
                     <CardItem
                         title="Mentor Collective DE&I"
                         subtitle="Mentor Collective | Issued Mar 2026"
@@ -772,15 +809,15 @@ const Vitae = () => {
                     <CardItem title="Arabic" description="Native language" />
                     <CardItem
                         title="French"
-                        description="High proficiency, language of education in school."
+                        description="Full professional proficiency"
                     />
                     <CardItem
                         title="English"
-                        description="High proficiency, language of education in college."
+                        description="Full professional proficiency"
                     />
                     <CardItem
                         title="Spanish"
-                        description="Beginner, Duolingo score of 38 (A2 level of CEFR)."
+                        description="Elementary proficiency (CEFR A2)"
                     />
                 </div>
             ),

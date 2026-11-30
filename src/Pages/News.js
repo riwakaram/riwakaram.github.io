@@ -6,6 +6,7 @@ import Carousel from "../Components/Carousel";
 import LebanonAIChallengeCertificate from "../Files/Lebanon_AI_&_IoT_Challenge_First_Place_Winner.pdf";
 import GrandTechCertificate from "../Files/Grand_Tech_2023_Certificate_of_Attendance.pdf";
 import ZAKACertificate from "../Files/ZAKA_AI_Bootcamp.pdf";
+import MEPCertificate from "../Files/MEP FA26 Certificate.pdf";
 import PrelimPDF from "../Images/Prelim.pdf";
 import CDC2025Presentation from "../Files/CDC2025Pres.pdf";
 import GEECSANTSPosterPDF from "../Files/GEECSANTS_Poster_2025.pdf";
@@ -108,6 +109,20 @@ const News = () => {
             linkText: "Conference website",
         },
         {
+            date: "November 24, 2026",
+            title: "Completed the Mentoring Excellence Certificate Program",
+            organization: "UCI",
+            text: "Completed the Mentoring Excellence Certificate Program (MEP) through UC Irvine’s Graduate Division. This milestone complements my work mentoring fellow graduate students in UCI’s Electrical Engineering and Computer Science (EECS) department.",
+            link: MEPCertificate,
+            linkText: "MEP certificate (PDF)",
+        },
+        {
+            date: "November 18, 2026",
+            title: "Henry Samueli Travel Award Fellowship",
+            organization: "UCI",
+            text: "Received the $2,500 Henry Samueli Travel Award Fellowship at UC Irvine in recognition of academic excellence, strong research progress, and good academic standing.",
+        },
+        {
             date: "October 23, 2026",
             title: "SoCal Control Workshop at UC Santa Barbara",
             organization: "UCSB",
@@ -200,7 +215,7 @@ const News = () => {
                     text: "Read on arXiv",
                 },
                 {
-                    href: "https://youtu.be/-2q-zy0wItk",
+                    href: "https://youtu.be/kgdDk6tI5J8",
                     text: "Experiments video",
                 },
             ],

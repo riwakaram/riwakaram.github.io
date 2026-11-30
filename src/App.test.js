@@ -10,10 +10,12 @@ beforeEach(() => {
 
 const openPage = (path) => render(<MemoryRouter initialEntries={[path]}><App /></MemoryRouter>);
 
-test("Projects is reachable from navigation and shows TBD", () => {
+test("Projects is reachable from navigation and links to the matching paper", () => {
     openPage("/");
     fireEvent.click(screen.getByRole("link", { name: "Projects" }));
-    expect(screen.getByRole("heading", { name: "TBD" })).toBeTruthy();
+    expect(screen.getAllByRole("article")).toHaveLength(3);
+    const project = within(screen.getByRole("article", { name: "Learning Altruistic Collaboration in Heterogeneous Multi-Team Systems" }));
+    expect(project.getByRole("link", { name: "Paper and experiments" }).getAttribute("href")).toBe("/publications#altruistic-collaboration");
     expect(document.title).toBe("Projects | Riwa Karam");
 });
 

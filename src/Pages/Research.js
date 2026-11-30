@@ -15,7 +15,7 @@ const Research = () => {
                     purpose.
                 </h2>
                 <p>
-                    Working at the intersection of robotics, machine learning,
+                    Working at the intersection of robotics, control, machine learning,
                     and optimization to understand how teams collaborate—and
                     turn those ideas into algorithms, interfaces, and experiments.
                 </p>

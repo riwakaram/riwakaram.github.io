@@ -2,7 +2,7 @@
     {
         "path": "/",
         "title": "Home",
-        "description": "PhD candidate in Electrical Engineering and Computer Science at UC Irvine. Collaborative multi-agent systems, robotics, machine learning, and human-swarm interaction."
+        "description": "Electrical and Computer Engineering PhD candidate at UC Irvine. Robotics, control, AI, multi-robot collaboration, and hands-on robot hardware experience."
     },
     {
         "path": "/research",
@@ -17,7 +17,7 @@
     {
         "path": "/projects",
         "title": "Projects",
-        "description": "Projects. Details are coming soon; explore the research page in the meantime."
+        "description": "Selected research projects in graph neural network allocation, sketch-to-swarm formation control, and energy-aware robot mobility scheduling."
     },
     {
         "path": "/news",

@@ -431,3 +431,19 @@ h1, h2, h3, h4, a { overflow-wrap: break-word; }
     .contact-profile-groups { gap: 2rem; margin: 2rem 0; }
 }
 .organization-logo-dark { background: #302e34; border-color: #302e34; }
+
+/* Research project results use the site's existing typography and palette. */
+.project-list { display: grid; gap: 1.5rem; margin-bottom: 3rem; }
+.project-card { padding: clamp(1.25rem, 3vw, 2.5rem); border: 1px solid var(--border-color); border-radius: var(--radius); background: var(--surface-color); scroll-margin-top: 6rem; }
+.project-card h3 { max-width: 42ch; font-size: clamp(1.35rem, 2.4vw, 1.85rem); line-height: 1.3; }
+.project-card .project-status { color: var(--accent-color); font-size: .9rem; font-weight: 600; }
+.project-card .tag-row { margin-block: 1rem 1.5rem; }
+.project-card > p, .project-card li { max-width: 80ch; }
+.project-card ul { padding-left: 1.25rem; margin-block: 1rem 1.5rem; }
+.project-card li + li { margin-top: .65rem; }
+
+.project-video { margin: 1.5rem 0; }
+.project-video-frame { position: relative; width: 100%; padding-top: 56.25%; overflow: hidden; border-radius: var(--radius); background: #000; }
+.project-video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.project-video figcaption { margin-top: .6rem; font-size: .9rem; }
+@media print { .project-video-frame { display: none; } }

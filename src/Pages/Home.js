@@ -7,9 +7,9 @@ import Resume from "../Files/Riwa_Karam_Resume.pdf";
 
 const Home = () => {
     const highlights = [
-        "PhD Candidate in Electrical Engineering and Computer Science at UC Irvine",
+        "PhD Candidate in Electrical and Computer Engineering at UC Irvine",
         "Member of the UCI Robot Ecology Lab advised by Professors Magnus Egerstedt and Yanning Shen",
-        "Researching multi-agent systems, machine learning, ecology robotics, and human-swarm interaction",
+        "Computer engineering foundation in architecture, microcontrollers, and embedded systems",
     ];
 
     const news = [
@@ -19,14 +19,14 @@ const Home = () => {
             text: "Getting ready for IEEE CDC 2026 in Hawaii! After a first CDC presentation in Rio de Janeiro in 2025, another chance to catch up with the control community and exchange ideas is ahead.",
         },
         {
-            date: "October 23, 2026",
-            title: "SoCal Control Workshop at UC Santa Barbara",
-            text: "Attended the Southern California Control Workshop at UCSB’s Loma Pelona! Another chance to connect with the regional control community and explore new ideas.",
+            date: "November 24, 2026",
+            title: "Mentoring Excellence Certificate Program",
+            text: "Completed UCI Graduate Division’s Mentoring Excellence Certificate Program (MEP), complementing my work mentoring fellow graduate students in UCI’s Electrical Engineering and Computer Science (EECS) department.",
         },
         {
-            date: "September 15, 2026",
-            title: "Invited ARM RoboTalk: Collaboration in Multi-Agent Systems",
-            text: "Shared ideas on multi-agent collaboration at an invited ARM RoboTalk in Austin, TX—from complementary robot capabilities to ecology-inspired resource sharing and graph neural networks.",
+            date: "November 18, 2026",
+            title: "Henry Samueli Travel Award Fellowship",
+            text: "Received the $2,500 Henry Samueli Travel Award Fellowship at UC Irvine in recognition of academic excellence, strong research progress, and good academic standing.",
         },
     ];
 
@@ -38,7 +38,7 @@ const Home = () => {
                 <NetworkArt className="hero-network" />
                 <div className="hero-copy">
                     <p className="eyebrow">
-                        Multi-agent systems, robotics and machine learning
+                        Robotics, control, AI and computer engineering
                     </p>
                     <h1>
                         Riwa Karam
@@ -47,18 +47,19 @@ const Home = () => {
                         </span>
                     </h1>
                     <p className="hero-lede">
-                        Exploring how robotic teams collaborate and adapt across
-                        complex environments.
+                        Building collaborative robot systems through learning,
+                        optimization, and hands-on hardware experimentation.
                     </p>
                     <div className="tag-row">
                         <span className="pill">Multi-Agent Systems</span>
                         <span className="pill">Machine Learning</span>
-                        <span className="pill">Optimization</span>
+                        <span className="pill">Control & Optimization</span>
+                        <span className="pill">Computer Hardware</span>
                         <span className="pill">Human-Swarm Interaction</span>
                     </div>
                     <div className="hero-actions">
                         <Link className="button-primary" to="/research">
-                            Explore research <span aria-hidden="true">↗</span>
+                            Explore research
                         </Link>
                         <Link className="button-secondary" to="/publications">
                             Publications
@@ -98,7 +99,7 @@ const Home = () => {
                 </div>
                 <div className="about-inline-links">
                     <p>
-                        Fourth-year PhD candidate in the{" "}
+                        PhD candidate in Electrical and Computer Engineering, in the{" "}
                         <a
                             href="https://engineering.uci.edu/dept/eecs/eecs-index.php"
                             target="_blank"
@@ -181,7 +182,12 @@ const Home = () => {
                             ASML
                         </a>{" "}
                         focused on high-precision systems, statistical modeling,
-                        and Bayesian machine learning.
+                        and Bayesian machine learning. My computer engineering
+                        foundation spans computer architecture, microcontrollers,
+                        embedded systems, and electrical-circuit analysis. At UCI,
+                        I built and maintained 34 differential-wheeled robots with
+                        lab teammates, integrating hardware, debugging, and Vicon
+                        motion capture for physical experiments.
                     </p>
                 </div>
             </section>

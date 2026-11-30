@@ -5,8 +5,9 @@
 [![GitHub Pages](https://img.shields.io/badge/Deployed_on-GitHub_Pages-222222?style=for-the-badge&logo=github)](https://pages.github.com/)
 
 The source code for my personal academic and professional website. The site
-presents my work in multi-agent systems, robotics, machine learning,
-optimization, and human-swarm interaction.
+presents my work in multi-agent systems, robotics, control, machine learning,
+optimization, and human-swarm interaction, grounded in computer engineering
+and hands-on robot hardware experience.
 
 **Live website:** [riwakaram.github.io](https://riwakaram.github.io)
 
@@ -17,8 +18,8 @@ publications, presentations, education, professional experience, awards, and
 recent activities. It is designed as a responsive single-page React
 application and deployed through GitHub Pages.
 
-The content reflects my work as a Ph.D. candidate in Electrical Engineering
-and Computer Science at the University of California, Irvine and as a member
+The content reflects my work as a Ph.D. candidate in Electrical
+and Computer Engineering at the University of California, Irvine and as a member
 of the UCI Robot Ecology Lab.
 
 ## Website Sections
@@ -27,7 +28,7 @@ of the UCI Robot Ecology Lab.
 | --- | --- |
 | **Home** | Research introduction, academic highlights, and recent updates |
 | **Research** | Current research directions in collaborative multi-agent systems, robot learning, hardware testbeds, and human-swarm interaction |
-| **Projects** | Placeholder page marked TBD |
+| **Projects** | Selected research projects, methods, scoped results, and manuscript status |
 | **Publications** | Papers, preprints, thesis work, presentations, posters, slides, and recordings |
 | **News** | Research milestones, conferences, internships, awards, and academic activities |
 | **CV** | Education, research and industry experience, service, certifications, awards, and technical skills |
@@ -122,7 +123,7 @@ Most website content is maintained directly in the relevant page component:
 - News and milestones: `src/Pages/News.js`
 - CV content: `src/Pages/Vitae.js`
 - Contact and profile links: `src/Pages/About.js`
-- Projects placeholder: `src/Pages/Projects.js`
+- Selected research projects: `src/Pages/Projects.js`
 - Homepage highlights: `src/Pages/Home.js`
 
 Supporting PDFs and images are stored in `src/Files` and `src/Images`.

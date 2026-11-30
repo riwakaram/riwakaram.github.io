@@ -12,7 +12,7 @@ const Header = ({ compact = false }) => {
         <header className={`site-header ${compact ? "site-header-compact" : ""}`}>
             <div className="page-heading-copy">
                 <p className="eyebrow">
-                    Multi-agent systems, robotics and machine learning
+                    Robotics, control, AI and computer engineering
                 </p>
                 <h1 className="name">{titles[pathname] || "Riwa Karam"}<span className="accent-dot" aria-hidden="true">.</span></h1>
                 <p className="description">
