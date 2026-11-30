@@ -1,35 +1,35 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "e49a50b6c6ff1f5a616d48574eceb778",
+    "revision": "1e792f6367d2dce03629653a8af5b761",
     "url": "/index.html"
   },
   {
-    "revision": "3212c8a9f2b9bead06a4",
+    "revision": "e634a43387ec32afe675",
     "url": "/static/css/2.d49569c5.chunk.css"
   },
   {
-    "revision": "a5a59bb42b19a28d5ee0",
-    "url": "/static/css/main.b488a808.chunk.css"
+    "revision": "d795822b611feef82dda",
+    "url": "/static/css/main.3100ea19.chunk.css"
   },
   {
-    "revision": "3212c8a9f2b9bead06a4",
-    "url": "/static/js/2.1a23c2de.chunk.js"
+    "revision": "e634a43387ec32afe675",
+    "url": "/static/js/2.aa9a96b0.chunk.js"
   },
   {
     "revision": "90455f630391e49cb4ec34b7495d1995",
-    "url": "/static/js/2.1a23c2de.chunk.js.LICENSE.txt"
+    "url": "/static/js/2.aa9a96b0.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "50aea8adcf194fc49939",
-    "url": "/static/js/3.e3c98e59.chunk.js"
+    "revision": "31e9345e916f574df44e",
+    "url": "/static/js/3.06b459d7.chunk.js"
   },
   {
-    "revision": "a5a59bb42b19a28d5ee0",
-    "url": "/static/js/main.5b1a7a22.chunk.js"
+    "revision": "d795822b611feef82dda",
+    "url": "/static/js/main.6bfcd1aa.chunk.js"
   },
   {
-    "revision": "2a938ef57283039f97b9",
-    "url": "/static/js/runtime-main.6c69dab5.js"
+    "revision": "4bd0018935d43b496afc",
+    "url": "/static/js/runtime-main.13248293.js"
   },
   {
     "revision": "70b2b18437bfc62d44055f1d37f5d2b0",
@@ -144,6 +144,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/MATLAB_Onramp_Course_Completion_Certificate.ed917bcc.pdf"
   },
   {
+    "revision": "b0f0c3b2e53ef8776217ca699c2791cc",
+    "url": "/static/media/MEP FA26 Certificate.b0f0c3b2.pdf"
+  },
+  {
     "revision": "be343bad288aa1e56162064243cbb674",
     "url": "/static/media/MS_Thesis.be343bad.pdf"
   },
@@ -172,8 +176,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/Riwa_Karam_2026_03_26.ad97382b.pdf"
   },
   {
-    "revision": "4e9028f059fcd85498370d79ef47dde4",
-    "url": "/static/media/Riwa_Karam_Resume.4e9028f0.pdf"
+    "revision": "8af9b8fc334f444fe9acec70f17070ed",
+    "url": "/static/media/Riwa_Karam_Resume.8af9b8fc.pdf"
   },
   {
     "revision": "2731e76a9d8614bcefb4cd9153bf7610",
