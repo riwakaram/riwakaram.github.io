@@ -58,19 +58,13 @@ const Home = () => {
                         <span className="pill">Human-Swarm Interaction</span>
                     </div>
                     <div className="hero-actions">
-                        <Link className="button-primary" to="/research">
-                            Explore research
-                        </Link>
-                        <Link className="button-secondary" to="/publications">
-                            Publications
-                        </Link>
                         <a
                             className="button-secondary"
                             href={Resume}
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            Resume (PDF)
+                            Resume (PDF) <span aria-hidden="true">↗</span>
                         </a>
                     </div>
                 </div>

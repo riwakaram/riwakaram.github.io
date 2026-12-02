@@ -10,6 +10,7 @@ import "./refresh.css";
 import "./buttons.css";
 import "./research-map.css";
 import "./publications.css";
+import "./polish.css";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(

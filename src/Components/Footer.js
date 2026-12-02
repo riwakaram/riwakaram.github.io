@@ -26,6 +26,7 @@ const Footer = () => (
         <div className="footer-identity">
             <strong>Riwa Karam</strong>
             <span>Electrical and Computer Engineering, UC Irvine</span>
+            <small className="footer-copyright">© 2026 Riwa Karam</small>
         </div>
         <nav className="footer-links" aria-label="Contact and profiles">
             {footerGroups.map(({ label, links }) => (

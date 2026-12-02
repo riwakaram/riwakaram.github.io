@@ -37,7 +37,7 @@
 .paper-list { display: grid; gap: 1.25rem; }
 .publications-page .paper-card {
     display: grid;
-    grid-template-columns: 10.5rem minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     gap: 0;
     padding: 0;
     overflow: hidden;
@@ -82,7 +82,7 @@
 .presentation-year-heading { display: flex; align-items: center; gap: 1rem; font-size: 1rem; color: var(--accent-strong); margin-bottom: 1rem; }
 .presentation-year-line { height: 1px; flex: 1; background: var(--border-color); position: relative; }
 .presentation-year-line::before { content: ""; position: absolute; width: .45rem; height: .45rem; border-radius: 50%; background: var(--accent-strong); top: -.2rem; }
-.presentation-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.presentation-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 .publications-page .presentation-card { border-top: 3px solid var(--accent-color); padding: 1.4rem; }
 .presentation-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .presentation-card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1rem; margin-bottom: 1rem; }

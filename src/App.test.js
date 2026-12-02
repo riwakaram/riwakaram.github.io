@@ -35,17 +35,18 @@ test("CV shows the timeline and opens details from section navigation", () => {
 
 test("Research includes four accessible conceptual illustrations", () => {
     openPage("/research");
-    expect(screen.getAllByRole("img", { name: /Concept illustration/ })).toHaveLength(4);
+    expect(within(screen.getByRole("region", { name: "Research areas" })).getAllByRole("img", { name: /Concept illustration/ })).toHaveLength(4);
     expect(screen.getByText("Conceptual illustrations of the research areas.")).toBeTruthy();
 });
 
-test("Research map updates its explanation and opens the matching area", () => {
+test("Research explorer updates its illustration and explanation and opens the matching area", () => {
     openPage("/");
     const map = screen.getByRole("group", { name: "Research topics" });
     fireEvent.click(within(map).getByRole("button", { name: "Learning" }));
     expect(within(map).getByRole("button", { name: "Learning" }).getAttribute("aria-pressed")).toBe("true");
     expect(within(map).getByRole("button", { name: "Collaboration" }).getAttribute("aria-pressed")).toBe("false");
     expect(screen.getByText(/Learning when sharing a robot is worth the trade-off/)).toBeTruthy();
+    expect(screen.getByRole("img", { name: /Concept illustration of a robot exploring branching paths/ })).toBeTruthy();
     const link = screen.getByRole("link", { name: /Explore this area/ });
     expect(link.getAttribute("href")).toBe("/research#learning");
     fireEvent.click(link);

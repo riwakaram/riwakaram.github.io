@@ -1,7 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import Header from "../Components/Header";
-import ResearchExplorer from "../Components/ResearchExplorer";
 import { researchAreas } from "../data/researchAreas";
 
 const Research = () => {
@@ -21,13 +20,14 @@ const Research = () => {
                 </p>
             </section>
 
-            <ResearchExplorer onResearchPage />
 
             <section className="research-grid" aria-label="Research areas">
                 {researchAreas.map((area, index) => (
                     <article className="research-card" id={area.id} key={area.title}>
+                        <div className="research-card-visual">
                         <div className="research-image"><img src={area.image} alt={area.alt} loading="lazy" width="1200" height="800" /><span className="research-index">0{index + 1}</span></div>
                         <div className="research-caption">{area.caption}</div>
+                        </div>
                         <div className="research-card-copy">
                         <h3>{area.title}</h3>
                         <p>{area.text}</p>

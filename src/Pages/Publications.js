@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import Header from "../Components/Header";
-import PublicationGraph from "../Components/PublicationGraph";
 import CDC2025Paper from "../Files/CDC2025.pdf";
 import CDC2025Presentation from "../Files/CDC2025Pres.pdf";
 import GEECSANTS2026Poster from "../Files/GEECS_2026_Poster.pdf";
@@ -270,18 +269,13 @@ const ResourceLinks = ({ links }) => (
     </div>
 );
 
-const PublicationCard = ({ item, index }) => (
+const PublicationCard = ({ item }) => (
     <article className="publication-card paper-card" id={item.id} aria-labelledby={`${item.id}-title`}>
-        <div className={`paper-cover paper-cover-${item.graph}`}>
-            <div className="paper-cover-index"><span>{item.year}</span><span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span></div>
-            <PublicationGraph variant={item.graph} />
-            <span className="paper-topic">{item.topic}</span>
-        </div>
         <div className="paper-content">
             <div className="publication-meta"><span>{item.type}</span>{item.status && <span className="paper-status">{item.status}</span>}</div>
             <h3 id={`${item.id}-title`}>{item.title}</h3>
             <p className="authors"><strong>R. Karam</strong>{item.authors.slice("R. Karam".length)}</p>
-            <p className="paper-venue">{item.venue}</p>
+            <p className="paper-venue">{item.venue} · {item.year}</p>
             <p className="paper-overview">{item.overview}</p>
             <ResourceLinks links={item.links} />
         </div>
